@@ -1,3 +1,8 @@
-Welcome to the unZENity-VR wiki!
+**Welcome to GothicVR Wiki!**  
+Here you find all the information needed to play or contribute to the game.
 
-In this wiki you find all the information needed to play or develop the game.
+For gamers, check out our setup instructions at:  
+[Gamer](../01--_-Gamer)
+
+For developers, look at:  
+[Developer](../01--_-Developer)
